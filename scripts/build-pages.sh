@@ -11,7 +11,6 @@ fi
 
 mkdir -p docs
 cp site/index.html site/app.js site/semantic.js site/dialogue-routing.js site/app.css site/favicon.svg site/factual-conversations.json docs/
-printf '%s\n' 'pybot.0sample.com' > docs/CNAME
 : > docs/.nojekyll
 
 GOOS=js GOARCH=wasm go build -trimpath -ldflags='-s -w' -o docs/pybot.wasm ./cmd/pybotwasm
