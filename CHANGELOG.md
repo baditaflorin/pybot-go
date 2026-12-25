@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Move the site to `https://baditaflorin.github.io/pybot-go/`: `0sample.com` is not being renewed and expires on 2026-12-29.
+
 ## 0.10.5 - 2026-11-21
 
 - Add CPU embedding examples and deterministic response policies for statements, emotions, acknowledgments, offers, requests, and personal questions.
